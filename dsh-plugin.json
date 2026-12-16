@@ -1,7 +1,7 @@
 {
   "$schema": "https://dsh.community/schemas/dsh-plugin-0.15.json",
-  "id": "dsh-tui-ecosystem.example-plugin",
-  "name": "dsh-TUI example plugin",
+  "id": "dsh-tui-token-speed",
+  "name": "Token Speed",
   "version": "0.1.0",
   "manifestVersion": "0.15",
   "facets": {
