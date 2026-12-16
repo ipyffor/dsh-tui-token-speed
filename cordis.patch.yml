@@ -5,7 +5,7 @@
 # rows the dsh-base layer already provides.
 - insert:
     - id: token-speed
-      name: @dsh-tui-ecosystem/dsh-tui-token-speed
+      name: "@dsh-tui-ecosystem/dsh-tui-token-speed"
       # Order after dsh-tui-extensions mounts the tuiStatus footer seam.
       inject: [tuiStatus]
       config:
