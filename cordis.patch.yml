@@ -1,11 +1,11 @@
-# Bundle patch for dsh-tui-token-speed: insert the plugin as a profile row.
+# Bundle patch for @dsh-tui-ecosystem/dsh-tui-token-speed: insert the plugin as a profile row.
 #
 # Override rows (no `insert`) replace the target row's WHOLE `config` — restate
 # every key the row owns. New rows go inside `insert`; never re-mount service
 # rows the dsh-base layer already provides.
 - insert:
     - id: token-speed
-      name: dsh-tui-token-speed
+      name: @dsh-tui-ecosystem/dsh-tui-token-speed
       # Order after dsh-tui-extensions mounts the tuiStatus footer seam.
       inject: [tuiStatus]
       config:

@@ -49,7 +49,7 @@ pnpm install
 pnpm build
 ```
 
-然后在 dsh-TUI 中安装本目录（或发布后的包名）：
+然后在 dsh-TUI 中安装本目录（或发布后的包名 `@dsh-tui-ecosystem/dsh-tui-token-speed`）：
 
 ```text
 /plugin install <本目录路径或包名>

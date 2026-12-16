@@ -8,7 +8,7 @@
  * steps (tool execution and request latency are excluded). No host types,
  * timers, or I/O live here, so the state machine is deterministic and directly
  * testable.
- * @module dsh-tui-token-speed/token-speed
+ * @module @dsh-tui-ecosystem/dsh-tui-token-speed/token-speed
  */
 /** Below this decode span a speed sample is not meaningful and is not taken. */
 export declare const MIN_SAMPLE_MS = 500;
